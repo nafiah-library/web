@@ -13,6 +13,7 @@
     "category": "আক্বীদাহ্",
     "cover": "https://i.ibb.co.com/VYQGvVqt/IMG-20261225-212048.png",
     "packages": ["১ দিন"],
+    "availability": true,
     "detailsUrl": "/book/kalimatut-taohid-la-ilaha-illallahu-muhammadur-rasulullah.html"
   },
   {
@@ -29,6 +30,7 @@
     "category": "আক্বীদাহ্",
     "cover": "https://i.ibb.co.com/TMFKSSdn/600x944.webp",
     "packages": ["১ দিন"],
+    "availability": true,
     "detailsUrl": "/book/ad-dursul-muhimmah-li-ammatil-ummah.html"
   },
   {
@@ -45,6 +47,7 @@
     "category": "আক্বীদাহ্",
     "cover": "https://i.ibb.co.com/5Wzg4td2/IMG-20261225-212013.png",
     "packages": ["১ দিন"],
+    "availability": true,
     "detailsUrl": "/book/al-wala-wal-bara-bondhutwa-o-shotruta.html"
   },
   {
@@ -61,6 +64,7 @@
     "category": "আক্বীদাহ্",
     "cover": "https://i.ibb.co.com/Ng7M6W4L/aqidar-charoti-moulik-poribhasha-scaled-600x934.webp",
     "packages": ["১ দিন", "২ দিন", "৩ দিন", "৪ দিন", "৫ দিন"],
+    "availability": true,
     "detailsUrl": "/book/aqidar-charti-moulik-poribhasha.html"
   },
   {
@@ -77,6 +81,7 @@
     "category": "আক্বীদাহ্",
     "cover": "https://i.ibb.co.com/R4PzFRfb/shishu-kishorder-upojogi-salafe-salehiner-akida-360x496.webp",
     "packages": ["১ দিন", "২ দিন", "৩ দিন"],
+    "availability": false,
     "detailsUrl": "/book/shishu-kishorder-upojogi-salafe-salehiner-akidah.html"
   },
   {
@@ -93,9 +98,10 @@
     "category": "আক্বীদাহ্",
     "cover": "https://i.ibb.co.com/TxCnz5T0/aqidah-lamiyyah-o-tar-bekkha-scaled-600x999.webp",
     "packages": ["১ দিন", "২ দিন", "৩ দিন"],
+    "availability": true,
     "detailsUrl": "/book/aqidah-al-lamiyyah-o-tar-bekkha.html"
   },
-   {
+  {
     "id": "aqidah-bisoyok-eksho-hadis",
     "title": "আকীদা বিষয়ক একশ হাদীস",
     "author": "শাইখ সালেহ ইবন আবদুল্লাহ আল-আসসাফ",
@@ -109,6 +115,7 @@
     "category": "আক্বীদাহ্",
     "cover": "https://i.ibb.co.com/cP5Rfm4/aqidah-bishoyok-100-hadis-scaled-600x928.webp",
     "packages": ["১ দিন", "২ দিন", "৩ দিন"],
+    "availability": true,
     "detailsUrl": "/book/aqidah-bisoyok-eksho-hadis.html"
   },
   {
@@ -125,6 +132,7 @@
     "category": "ফিক্বহ",
     "cover": "https://i.ibb.co.com/0VnQDmsJ/item-3400-1760968377.jpg",
     "packages": ["১ দিন"],
+    "availability": true,
     "detailsUrl": "/book/salat-poritayyag-karir-bidhan.html"
   },
   {
@@ -141,6 +149,7 @@
     "category": "ফিক্বহ",
     "cover": "https://i.ibb.co.com/chRKG9Xw/Front-Usul-O-Fiqher-Mulniti-250x389.webp",
     "packages": ["১ দিন", "২ দিন", "৩ দিন"],
+    "availability": true,
     "detailsUrl": "/book/usul-o-fiqher-mulniti-somuho.html"
   },
   {
@@ -157,6 +166,7 @@
     "category": "ফিক্বহ",
     "cover": "https://i.ibb.co.com/m3MdZ4Z/IMG-20261226-084939.png",
     "packages": ["১ দিন"],
+    "availability": true,
     "detailsUrl": "/book/ek-nojore-salat.html"
   },
   {
@@ -173,6 +183,7 @@
     "category": "ফিক্বহ",
     "cover": "https://i.ibb.co.com/NgVcYC5q/font.jpg",
     "packages": ["১ দিন", "২ দিন", "৩ দিন", "৪ দিন", "৫ দিন"],
+    "availability": false,
     "detailsUrl": "/book/amra-hadis-mante-baddho.html"
   }
 ]
