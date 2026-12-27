@@ -238,23 +238,6 @@
     "detailsUrl": "/book/amra-hadis-mante-baddho.html"
   },
   {
-    "id": "abar-eshechi-fire",
-    "title": "আবার এসেছি ফিরে",
-    "author": "বারা'আ আশ-শামী",
-    "translator": "আব্দুল্লাহ মজুমদার",
-    "editor": "",
-    "publisher": "দারুল কারার পাবলিকেশন্সী",
-    "series": "",
-    "volume": "",
-    "binding": "পেপারব্যাক",
-    "pages": "১১২",
-    "category": "আত্মশুদ্ধি ও অনুপ্রেরণা",
-    "cover": "https://i.ibb.co.com/YzMq0Dc/abar-esechi-fire-600x928.webp",
-    "packages": ["১ দিন", "২ দিন", "৩ দিন", "৪ দিন", "৫ দিন"],
-    "availability": true,
-    "detailsUrl": "/book/abar-eshechi-fire.html"
-  },
-  {
     "id": "ohonkar",
     "title": "অহংকার",
     "author": "শাইখ মুহাম্মাদ ছ্বলিহ আল মুনাজ্জিদ",
@@ -290,7 +273,7 @@
   },
   {
     "id": "nifaq",
-    "title": "অহংকার",
+    "title": "নিফাক",
     "author": "শাইখ মুহাম্মাদ ছ্বলিহ আল মুনাজ্জিদ",
     "translator": "ইসলাম হাউজ",
     "editor": "শাইখ ড. মুহাম্মাদ মনজুর ইলাহী",
@@ -389,6 +372,23 @@
     "packages": ["১ দিন", "২ দিন", "৩ দিন"],
     "availability": true,
     "detailsUrl": "/book/porhejgari.html"
+  },
+  {
+    "id": "abar-eshechi-fire",
+    "title": "আবার এসেছি ফিরে",
+    "author": "বারা'আ আশ-শামী",
+    "translator": "আব্দুল্লাহ মজুমদার",
+    "editor": "",
+    "publisher": "দারুল কারার পাবলিকেশন্সী",
+    "series": "",
+    "volume": "",
+    "binding": "পেপারব্যাক",
+    "pages": "১১২",
+    "category": "আত্মশুদ্ধি ও অনুপ্রেরণা",
+    "cover": "https://i.ibb.co.com/YzMq0Dc/abar-esechi-fire-600x928.webp",
+    "packages": ["১ দিন", "২ দিন", "৩ দিন", "৪ দিন", "৫ দিন"],
+    "availability": true,
+    "detailsUrl": "/book/abar-eshechi-fire.html"
   },
    {
     "id": "bhalobasha-zina-kare-koy",
