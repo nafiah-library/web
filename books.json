@@ -135,6 +135,23 @@
     "availability": true,
     "detailsUrl": "/book/aqidah-bisoyok-eksho-hadis.html"
   },
+   {
+    "id": "eman-bisoyok-eksho-proshnottor",
+    "title": "ঈমান বিষয়ক ১০০ প্রশ্নোত্তর",
+    "author": "জাকারিয়া শাহীন",
+    "translator": "",
+    "editor": "শাইখ ড. আবু বকর মুহাম্মাদ যাকারিয়া",
+    "publisher": "আলোকিত প্রকাশনী",
+    "series": "",
+    "volume": "",
+    "binding": "পেপারব্যাক",
+    "pages": "৭২",
+    "category": "আক্বীদাহ্ ও মানহাজ",
+    "cover": "https://i.ibb.co.com/YBXDh0n7/iman-bishoyok-100-proshnottor-scaled-600x928.webp",
+    "packages": ["১ দিন", "২ দিন", "৩ দিন"],
+    "availability": true,
+    "detailsUrl": "/book/eman-bisoyok-eksho-proshnottor.html"
+  },
   {
     "id": "salat-poritayyag-karir-bidhan",
     "title": "সলাত পরিত্যাগকারীর বিধান ",
